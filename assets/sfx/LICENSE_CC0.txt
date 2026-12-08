@@ -1,0 +1,17 @@
+Sound Effect License & Provenance (CC0 1.0 Universal / Public Domain)
+====================================================================
+
+Assets in this folder:
+  - hit1_shutter_slam.wav : Mastered Beat-1 giant mechanical camera shutter + dark metallic cinema slam
+  - hit2_shutter_lock.wav : Mastered Beat-2 crisp mechanical shutter click + metallic low-end lock
+
+All raw source recordings were sourced strictly under CC0 1.0 Universal (Public Domain Dedication,
+commercial use permitted with zero attribution required) from Robj1925/free-sfx-library:
+  - jinglescript-sfx/camera-shutter.wav (CC0 1.0)
+  - barty-motion-graphics/impact/fs-222517-dramatic-hit.ogg (Freesound CC0 1.0)
+  - cc0-motion/cc_slam.wav (CC0 1.0)
+  - cc0-motion/cc_impact2.wav (CC0 1.0)
+
+Replacement note for L'Oreal post-production / R&D:
+  Drop any custom 44.1kHz/48kHz WAV files with the same filenames (or pass --sfx1 / --sfx2)
+  to hot-swap sound design without modifying code.

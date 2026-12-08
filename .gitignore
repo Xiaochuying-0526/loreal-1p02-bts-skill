@@ -1,0 +1,19 @@
+# Secrets (NEVER commit!)
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Local test inputs, reference videos, and generated outputs (keep repo clean & privacy-safe)
+inputs/
+outputs/
+samples/
+*.tmp
+.last_task.json
+.DS_Store
+Thumbs.db
